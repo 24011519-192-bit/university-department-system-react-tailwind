@@ -25,38 +25,38 @@ export default function Courses() {
   return (
     <div>
       <Navbar />
-      <header className="hero">
-        <div className="hero-content flex-center">
-          <h1>Courses Offered</h1>
-          <p className="hero-tagline">Explore our comprehensive curriculum.</p>
+      <header className="min-h-[85vh] bg-gradient-to-br from-dark to-primary text-white flex flex-col md:flex-row items-center px-[5%] py-8 pt-16 md:pt-8 gap-8 text-center md:text-left">
+        <div className="flex-1 flex flex-col gap-6 justify-center items-center w-full">
+          <h1 className="text-white text-[2.5rem] md:text-[3.5rem] leading-[1.2] font-playfair font-bold text-center">Courses Offered</h1>
+          <p className="text-[1.25rem] text-light text-center">Explore our comprehensive curriculum.</p>
         </div>
       </header>
 
-      <main className="container">
-        <div className="search-container">
+      <main className="w-full max-w-[1200px] mx-auto p-8 flex flex-col gap-8">
+        <div className="flex justify-center mb-8">
           <input 
             type="text" 
-            className="search-input" 
+            className="w-full max-w-[500px] px-6 py-3 border-2 border-primary rounded-[50px] text-base" 
             placeholder="Search courses by name or code..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
           />
         </div>
 
-        <table className="data-table">
+        <table className="w-full border-collapse bg-card shadow-[0_4px_6px_rgba(0,0,0,0.05)]">
           <thead>
             <tr>
-              <th>Course Code</th>
-              <th>Course Name</th>
-              <th>Semester</th>
+              <th className="p-4 text-left border-b border-light bg-primary text-white font-bold">Course Code</th>
+              <th className="p-4 text-left border-b border-light bg-primary text-white font-bold">Course Name</th>
+              <th className="p-4 text-left border-b border-light bg-primary text-white font-bold">Semester</th>
             </tr>
           </thead>
           <tbody>
             {filteredCourses.map((course, index) => (
-              <tr key={index}>
-                <td>{course.code}</td>
-                <td>{course.name}</td>
-                <td>{course.sem}</td>
+              <tr key={index} className="hover:bg-light transition-colors">
+                <td className="p-4 text-left border-b border-light">{course.code}</td>
+                <td className="p-4 text-left border-b border-light">{course.name}</td>
+                <td className="p-4 text-left border-b border-light">{course.sem}</td>
               </tr>
             ))}
           </tbody>

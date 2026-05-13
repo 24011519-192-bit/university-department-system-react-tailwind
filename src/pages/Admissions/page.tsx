@@ -43,105 +43,105 @@ export default function Admissions() {
   return (
     <div>
       <Navbar />
-      <header className="hero">
-        <div className="hero-content flex-center">
-          <h1>Admissions</h1>
-          <p className="hero-tagline">Start your journey in Computer Science.</p>
+      <header className="min-h-[85vh] bg-gradient-to-br from-dark to-primary text-white flex flex-col md:flex-row items-center px-[5%] py-8 pt-16 md:pt-8 gap-8 text-center md:text-left">
+        <div className="flex-1 flex flex-col gap-6 justify-center items-center w-full">
+          <h1 className="text-white text-[2.5rem] md:text-[3.5rem] leading-[1.2] font-playfair font-bold text-center">Admissions</h1>
+          <p className="text-[1.25rem] text-light text-center">Start your journey in Computer Science.</p>
         </div>
       </header>
 
-      <main className="container">
+      <main className="w-full max-w-[1200px] mx-auto p-8 flex flex-col gap-8">
         
-        <div className="section-heading">
-          <h2>Requirements & Process</h2>
+        <div className="text-center mb-8 relative flex flex-col items-center after:content-[''] after:w-[60px] after:h-[3px] after:bg-primary after:mt-2.5">
+          <h2 className="font-playfair text-primary text-2xl font-bold">Requirements & Process</h2>
         </div>
-        <div className="flex-row">
-          <div className="card">
-            <h3>Eligibility Requirements</h3>
-            <p>- Minimum 60% marks in Intermediate (FSc/ICS) or equivalent.</p>
-            <p>- Valid entry test score (NTS or UOG Entry Test).</p>
+        <div className="flex flex-col md:flex-row gap-6 flex-wrap">
+          <div className="bg-card rounded-lg p-6 shadow-[0_4px_6px_rgba(0,0,0,0.05)] border-2 border-transparent transition-all duration-300 flex flex-col flex-[1_1_300px] hover:border-primary hover:-translate-y-1.5 hover:shadow-[0_8px_15px_rgba(0,0,0,0.1)]">
+            <h3 className="font-playfair text-primary text-xl font-bold mb-2">Eligibility Requirements</h3>
+            <p className="mb-2 text-gray-700">- Minimum 60% marks in Intermediate (FSc/ICS) or equivalent.</p>
+            <p className="text-gray-700">- Valid entry test score (NTS or UOG Entry Test).</p>
           </div>
-          <div className="card">
-            <h3>Process Steps</h3>
-            <p>1. Fill out the online application.</p>
-            <p>2. Submit required documents.</p>
-            <p>3. Appear for the entry test.</p>
-            <p>4. Check merit list and pay fees.</p>
+          <div className="bg-card rounded-lg p-6 shadow-[0_4px_6px_rgba(0,0,0,0.05)] border-2 border-transparent transition-all duration-300 flex flex-col flex-[1_1_300px] hover:border-primary hover:-translate-y-1.5 hover:shadow-[0_8px_15px_rgba(0,0,0,0.1)]">
+            <h3 className="font-playfair text-primary text-xl font-bold mb-2">Process Steps</h3>
+            <p className="mb-2 text-gray-700">1. Fill out the online application.</p>
+            <p className="mb-2 text-gray-700">2. Submit required documents.</p>
+            <p className="mb-2 text-gray-700">3. Appear for the entry test.</p>
+            <p className="text-gray-700">4. Check merit list and pay fees.</p>
           </div>
         </div>
 
-        <div className="section-heading">
-          <h2>Important Deadlines</h2>
+        <div className="text-center mb-8 relative flex flex-col items-center after:content-[''] after:w-[60px] after:h-[3px] after:bg-primary after:mt-2.5">
+          <h2 className="font-playfair text-primary text-2xl font-bold">Important Deadlines</h2>
         </div>
-        <table className="data-table">
+        <table className="w-full border-collapse bg-card shadow-[0_4px_6px_rgba(0,0,0,0.05)]">
           <thead>
             <tr>
-              <th>Event</th>
-              <th>Date</th>
+              <th className="p-4 text-left border-b border-light bg-primary text-white font-bold">Event</th>
+              <th className="p-4 text-left border-b border-light bg-primary text-white font-bold">Date</th>
             </tr>
           </thead>
           <tbody>
-            <tr>
-              <td>Application Deadline</td>
-              <td>August 15, 2026</td>
+            <tr className="hover:bg-light transition-colors">
+              <td className="p-4 text-left border-b border-light">Application Deadline</td>
+              <td className="p-4 text-left border-b border-light">August 15, 2026</td>
             </tr>
-            <tr>
-              <td>Entry Test</td>
-              <td>August 22, 2026</td>
+            <tr className="hover:bg-light transition-colors">
+              <td className="p-4 text-left border-b border-light">Entry Test</td>
+              <td className="p-4 text-left border-b border-light">August 22, 2026</td>
             </tr>
-            <tr>
-              <td>First Merit List</td>
-              <td>September 1, 2026</td>
+            <tr className="hover:bg-light transition-colors">
+              <td className="p-4 text-left border-b border-light">First Merit List</td>
+              <td className="p-4 text-left border-b border-light">September 1, 2026</td>
             </tr>
-            <tr>
-              <td>Commencement of Classes</td>
-              <td>September 15, 2026</td>
+            <tr className="hover:bg-light transition-colors">
+              <td className="p-4 text-left border-b border-light">Commencement of Classes</td>
+              <td className="p-4 text-left border-b border-light">September 15, 2026</td>
             </tr>
           </tbody>
         </table>
 
-        <div className="section-heading">
-          <h2>Admission Inquiry</h2>
+        <div className="text-center mb-8 relative flex flex-col items-center after:content-[''] after:w-[60px] after:h-[3px] after:bg-primary after:mt-2.5">
+          <h2 className="font-playfair text-primary text-2xl font-bold">Admission Inquiry</h2>
         </div>
-        <div className="card flex-center">
-          <form className="validate-form" onSubmit={handleSubmit}>
-            <div className="form-group">
-              <label htmlFor="name">Full Name</label>
+        <div className="bg-card rounded-lg p-6 shadow-[0_4px_6px_rgba(0,0,0,0.05)] border-2 border-transparent transition-all duration-300 flex flex-col flex-[1_1_300px] hover:border-primary hover:-translate-y-1.5 hover:shadow-[0_8px_15px_rgba(0,0,0,0.1)] justify-center items-center">
+          <form className="w-full max-w-[500px]" onSubmit={handleSubmit}>
+            <div className="flex flex-col gap-2 mb-4 w-full">
+              <label htmlFor="name" className="font-semibold text-gray-700">Full Name</label>
               <input 
                 type="text" 
                 id="name" 
                 name="name" 
-                className={`form-input ${errors.name ? 'error' : ''}`}
+                className={`p-3 border rounded font-inter w-full ${errors.name ? 'border-red-500' : 'border-[#ccc]'}`}
                 value={formData.name}
                 onChange={e => setFormData({...formData, name: e.target.value})}
               />
-              <span className={`error-msg ${errors.name ? 'show-error' : ''}`}>{errors.name}</span>
+              <span className={`text-red-500 text-[0.85rem] ${errors.name ? '!block' : 'hidden'}`}>{errors.name}</span>
             </div>
-            <div className="form-group">
-              <label htmlFor="email">Email Address</label>
+            <div className="flex flex-col gap-2 mb-4 w-full">
+              <label htmlFor="email" className="font-semibold text-gray-700">Email Address</label>
               <input 
                 type="email" 
                 id="email" 
                 name="email" 
-                className={`form-input ${errors.email ? 'error' : ''}`}
+                className={`p-3 border rounded font-inter w-full ${errors.email ? 'border-red-500' : 'border-[#ccc]'}`}
                 value={formData.email}
                 onChange={e => setFormData({...formData, email: e.target.value})}
               />
-              <span className={`error-msg ${errors.email ? 'show-error' : ''}`}>{errors.email}</span>
+              <span className={`text-red-500 text-[0.85rem] ${errors.email ? '!block' : 'hidden'}`}>{errors.email}</span>
             </div>
-            <div className="form-group">
-              <label htmlFor="message">Your Inquiry</label>
+            <div className="flex flex-col gap-2 mb-4 w-full">
+              <label htmlFor="message" className="font-semibold text-gray-700">Your Inquiry</label>
               <textarea 
                 id="message" 
                 name="message" 
-                className={`form-input ${errors.message ? 'error' : ''}`} 
+                className={`p-3 border rounded font-inter w-full ${errors.message ? 'border-red-500' : 'border-[#ccc]'}`} 
                 rows={4}
                 value={formData.message}
                 onChange={e => setFormData({...formData, message: e.target.value})}
               ></textarea>
-              <span className={`error-msg ${errors.message ? 'show-error' : ''}`}>{errors.message}</span>
+              <span className={`text-red-500 text-[0.85rem] ${errors.message ? '!block' : 'hidden'}`}>{errors.message}</span>
             </div>
-            <button type="submit" className="btn-pill btn-primary">Send Inquiry</button>
+            <button type="submit" className="rounded-[50px] px-6 py-3 font-semibold cursor-pointer border-none transition-all duration-300 inline-flex justify-center items-center bg-primary text-white hover:bg-dark w-full">Send Inquiry</button>
           </form>
         </div>
 

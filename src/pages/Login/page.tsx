@@ -40,52 +40,52 @@ export default function Login() {
     <div>
       <Navbar />
 
-      <div className="auth-container">
-        <div className="card auth-card">
-          <h2 className="auth-title">University of Gujrat</h2>
-          <p className="hero-tagline">CS Department Portal</p>
+      <div className="flex justify-center items-center min-h-[calc(100vh-160px)] p-8">
+        <div className="bg-card rounded-lg p-6 shadow-[0_4px_6px_rgba(0,0,0,0.05)] border-2 border-transparent transition-all duration-300 flex flex-col flex-[1_1_300px] hover:border-primary hover:-translate-y-1.5 hover:shadow-[0_8px_15px_rgba(0,0,0,0.1)] w-full max-w-[400px]">
+          <h2 className="font-playfair text-primary text-2xl font-bold text-center mb-6">University of Gujrat</h2>
+          <p className="text-[1.25rem] text-gray-600 text-center mb-6">CS Department Portal</p>
           
-          <form className="validate-form" onSubmit={handleSubmit}>
-            <div className="form-group">
-              <label htmlFor="email">Email</label>
+          <form className="w-full" onSubmit={handleSubmit}>
+            <div className="flex flex-col gap-2 mb-4 w-full">
+              <label htmlFor="email" className="font-semibold text-gray-700">Email</label>
               <input 
                 type="email" 
                 id="email" 
                 name="email" 
-                className={`form-input ${errors.email ? 'error' : ''}`}
+                className={`p-3 border rounded font-inter w-full ${errors.email ? 'border-red-500' : 'border-[#ccc]'}`}
                 value={formData.email}
                 onChange={e => setFormData({...formData, email: e.target.value})}
               />
-              <span className={`error-msg ${errors.email ? 'show-error' : ''}`}>{errors.email}</span>
+              <span className={`text-red-500 text-[0.85rem] ${errors.email ? '!block' : 'hidden'}`}>{errors.email}</span>
             </div>
             
-            <div className="form-group">
-              <label htmlFor="password">Password</label>
-              <div className="password-wrapper">
+            <div className="flex flex-col gap-2 mb-4 w-full">
+              <label htmlFor="password" className="font-semibold text-gray-700">Password</label>
+              <div className="relative flex items-center w-full">
                 <input 
                   type={showPassword ? "text" : "password"} 
                   id="password" 
                   name="password" 
-                  className={`form-input ${errors.password ? 'error' : ''}`}
+                  className={`p-3 border rounded font-inter w-full ${errors.password ? 'border-red-500' : 'border-[#ccc]'}`}
                   value={formData.password}
                   onChange={e => setFormData({...formData, password: e.target.value})}
                 />
                 <button 
                   type="button" 
-                  className="toggle-password"
+                  className="absolute right-[10px] bg-transparent border-none cursor-pointer text-primary font-medium"
                   onClick={() => setShowPassword(!showPassword)}
                 >
                   {showPassword ? 'Hide' : 'Show'}
                 </button>
               </div>
-              <span className={`error-msg ${errors.password ? 'show-error' : ''}`}>{errors.password}</span>
+              <span className={`text-red-500 text-[0.85rem] ${errors.password ? '!block' : 'hidden'}`}>{errors.password}</span>
             </div>
             
-            <button type="submit" className="btn-pill btn-primary">Login</button>
+            <button type="submit" className="rounded-[50px] px-6 py-3 font-semibold cursor-pointer border-none transition-all duration-300 inline-flex justify-center items-center bg-primary text-white hover:bg-dark mt-4 w-full">Login</button>
           </form>
           
-          <p>
-            Don't have an account? <Link to="/register"><strong>Register here</strong></Link>
+          <p className="mt-6 text-center text-gray-700">
+            Don't have an account? <Link to="/register" className="text-primary hover:text-accent transition-colors"><strong>Register here</strong></Link>
           </p>
         </div>
       </div>
